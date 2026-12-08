@@ -5,6 +5,8 @@
 
 这是一个 [Claude Code](https://claude.com/claude-code) **Skill**：在面试前帮你做公司调研、JD 拆解、Q&A 预测、反问设计，面试中给临场话术，面试后做录音复盘与薄弱点诊断。开箱即用、隐私本地化，填入你自己的资料即可。
 
+也可以先[在线试用 interview-coach 的备面与复盘流程](https://socialistic.ai/zh/skill/interview-coach-bc5970?utm_source=github&utm_medium=readme&utm_campaign=20261204-niche-ai-sim-tools&utm_content=hyperlink)，传入自己的岗位和 JD 直接跑一遍各模式流程。
+
 ## 安装
 
 把本仓库放到 Claude Code 的 skills 目录下即可（目录名就叫 `interview-coach`）：
